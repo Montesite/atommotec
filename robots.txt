@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://atommotec.com.br/sitemap.xml
+Sitemap: https://atommo.com.br/sitemap.xml
